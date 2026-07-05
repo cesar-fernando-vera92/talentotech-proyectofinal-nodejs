@@ -13,6 +13,12 @@ Incluye:
 
 ## Ejecutar localmente
 
+Clonar el proyecto
+
+```bash
+  git clone https://github.com/cesar-fernando-vera92/talentotech-proyectofinal-nodejs
+```
+
 
 Acceder al directorio del proyecto
 
